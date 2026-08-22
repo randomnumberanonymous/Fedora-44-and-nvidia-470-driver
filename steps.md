@@ -1,4 +1,4 @@
-
+# Disclaimer: Please Excuse my english. I will edit later on.
 # My issue
 
 I have a core i5 10400 system on 410 or 420 motherboard and gt 740 card. I have a Zr30w monitor that needs either display port or dvid to display 2560x1600. So I had to use the gt 740 as the motherboard only had vga, also the cpu was heating as my environment has ambient temprature in 35 deg C and higher. So I had to use the output from gt740 or buy a new card.
